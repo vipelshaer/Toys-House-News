@@ -1,0 +1,8 @@
+logo=https://raw.githubusercontent.com/vipelshaer/Toys-House-News/refs/heads/main/logo.png
+video=https://raw.githubusercontent.com/vipelshaer/Toys-House-News/refs/heads/main/video.png
+kodi=https://raw.githubusercontent.com/vipelshaer/Toys-House-News/refs/heads/main/kodi.png
+music=https://raw.githubusercontent.com/vipelshaer/Toys-House-News/refs/heads/main/music.png
+app=https://raw.githubusercontent.com/vipelshaer/Toys-House-News/refs/heads/main/app.png
+recommend=https://raw.githubusercontent.com/vipelshaer/Toys-House-News/refs/heads/main/recommend.png
+bg=https://raw.githubusercontent.com/vipelshaer/Toys-House-News/refs/heads/main/bg.png
+appsbg=https://raw.githubusercontent.com/vipelshaer/Toys-House-News/refs/heads/main/appsbg.png
